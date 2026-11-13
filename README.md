@@ -56,6 +56,10 @@ clients, though some (e.g. the VS Code extension) may need a reload.
 |---|---|
 | `consent-mode-v2-gtm` | Configure Google Consent Mode V2 in GTM against the free tier of the Complianz GDPR/CCPA plugin — triggers, tags, cookie mapping, Tag Assistant verification, GA4 setup. |
 | `shopify-audit-setup` | Set up a Shopify collection-page SEO audit for a new store: auto-discovers relevant CSS classes from a sample page, generates a project config, and includes the crawler script (`scripts/shopify_colecciones.py`) that runs it. |
+| `auditoria-local` | Local SEO audit for a business with a Google Business Profile: category, reviews and reply rate, review velocity, NAP consistency, LocalBusiness schema, service pages, profile searches/actions and an optional Maps rank grid (DataForSEO). Read-only. (Spanish) |
+| `diseno-web` | End-to-end web design brief → build → review → platform handoff (WordPress/Elementor, HTML, Shopify, email), reusing the existing brand or extracting it from the site. Orchestrates `hallmark` and `impeccable` if installed. (Spanish) |
+| `reel` | Extract caption, transcript and on-screen text from an Instagram / TikTok / YouTube Shorts link, trying a lightweight video MCP first. (Spanish) |
+| `mejora-sistema` | Weekly review of local Claude Code session history (local script, no third parties): recurring corrections, tool errors, denied permissions, repeated requests → proposes skills, rules or memory to add — and what to delete. Proposes only. (Spanish) |
 
 ## Notes
 

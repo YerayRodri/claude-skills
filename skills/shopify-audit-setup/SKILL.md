@@ -138,11 +138,11 @@ Añade al final del `CLAUDE.md` del proyecto esta sección (o créala si no exis
 ```markdown
 ## Auditoría de Colecciones Shopify
 
-- **Script:** `{ruta_de_esta_skill}/scripts/shopify_colecciones.py`
+- **Script:** `~/.claude/skills/shopify-audit-setup/scripts/shopify_colecciones.py`
 - **Config:** `.claude/config_colecciones.json`
 - **Ejecutar:**
   ```bash
-  python3 {ruta_de_esta_skill}/scripts/shopify_colecciones.py \
+  python3 ~/.claude/skills/shopify-audit-setup/scripts/shopify_colecciones.py \
     --config {ruta_proyecto}/.claude/config_colecciones.json
   ```
 - **Checks configurados:** [lista de los checks con su nombre]
@@ -167,7 +167,7 @@ Di al usuario: "✅ Configuración guardada. Para auditar las colecciones de [pr
 
 ## Notas importantes
 
-- El script universal está en `{ruta_de_esta_skill}/scripts/shopify_colecciones.py`
+- El script universal está en `~/.claude/skills/shopify-audit-setup/scripts/shopify_colecciones.py`
 - Si no hay `collection-header` ni `custom-seo-description`, el tema renderiza diferente — hay que investigar antes de proponer checks
 - El check `contains_text: "FAQPage"` funciona en **cualquier** tema Shopify que use schema.org — no cambia
 - `delay_seconds: 1.2` es respetuoso con el servidor; no bajar de 0.8
